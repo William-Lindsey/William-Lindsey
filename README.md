@@ -33,21 +33,21 @@
 ## Course Portfolio
 
 <details>
-<summary><strong>A+ Core 1</strong></summary>
+<summary><strong>Course 1: Networking I</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>A+ Core 2</strong></summary>
+<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Networking+</strong></summary>
+<summary><strong>Course 3: Operating Systems I</strong></summary>
 
 *No labs added yet.*
 
